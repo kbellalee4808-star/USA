@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>미국 크루즈 준비 서류</title>
+<meta name="description" content="여권 유효기간, ESTA(여권 갱신 후 재신청 포함), 대신 신청하는 법, 출발 당일 준비물까지 한 장으로 정리했어요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="미국 크루즈 준비 서류 한 장 정리">
+<meta property="og:description" content="여권 · ESTA · 승선일까지, 이 페이지만 보고 체크하세요.">
+<meta property="og:url" content="https://kbellalee4808-star.github.io/usa/">
+<meta property="og:image" content="https://kbellalee4808-star.github.io/usa/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 다정하지만 정확한 여행 서류 안내서
+   IDEA: 승선 전 받는 '보딩 서류 봉투' — 여권·ESTA·승선권이 한 장씩 차례로
+   PICTURE: 첫 화면에 D-6개월 → 승선일 타임라인 + 진행률 링
+   COLOUR and TYPE: Navy #1B3A5C · Gold #D4A94A · Ivory #FAF7F2 / G마켓산스·Noto Sans KR
+   LAYOUT: 한 줄 모바일 칼럼, 섹션 바로가기, 체크박스 카드 */
+:root{color-scheme:light dark;
+--bg:light-dark(#FAF7F2,#0f1d2e);--card:light-dark(#ffffff,#172a40);--ink:light-dark(#1B2A3A,#eef2f6);
+--sub:light-dark(#5a6878,#a9b7c6);--navy:#1B3A5C;--gold:#D4A94A;--line:light-dark(#e8e1d4,#29405a);
+--warn:light-dark(#fff4e0,#3a2e17);--warnink:light-dark(#8a5a00,#f3cf86);--okbg:light-dark(#eaf3ee,#173326);--okink:light-dark(#1f6b45,#9fdcb8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR',system-ui,sans-serif;word-break:keep-all;overflow-x:clip;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2,h3{font-family:'GmarketSans','Noto Sans KR',sans-serif;line-height:1.2;text-wrap:balance;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.hero{background:var(--navy);color:#fff;padding:44px 0 34px}
+.hero .ov{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.02em}
+.hero h1{font-size:clamp(30px,7vw,44px);font-weight:900;margin:8px 0 12px}
+.hero p{margin:0;color:#d6e0ea;font-size:16px}
+.ring{display:flex;gap:16px;align-items:center;margin-top:24px;background:rgba(255,255,255,.07);border:1px solid rgba(212,169,74,.4);border-radius:16px;padding:16px}
+.ring svg{width:74px;height:74px;flex:none}
+.ring b{color:var(--gold);font-size:20px}
+.ring small{display:block;color:#c8d3de;font-size:13px}
+.rbtn{margin-top:8px;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:10px;padding:8px 12px;font:inherit;font-size:13px;min-height:44px}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 18px;max-width:760px;margin:0 auto;scrollbar-width:none}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500;padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+section{padding:34px 0 8px}
+.ov2{color:var(--gold);font-weight:700;font-size:13px}
+section h2{font-size:clamp(24px,5.5vw,30px);margin:4px 0 14px;color:light-dark(var(--navy),#fff)}
+h3{font-size:18px;margin:22px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl:before{content:"";position:absolute;left:46px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl>li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px;margin-bottom:14px;position:relative}
+.dd{font-family:'GmarketSans','Noto Sans KR',sans-serif;font-weight:900;font-size:14px;background:var(--navy);color:var(--gold);border-radius:10px;text-align:center;padding:8px 4px;height:max-content;white-space:nowrap;z-index:1}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:8px;cursor:pointer;min-height:50px}
+.chk input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--gold);border-radius:7px;margin:1px 0 0;display:grid;place-content:center;cursor:pointer}
+.chk input:checked{background:var(--gold)}
+.chk input:checked:after{content:"";width:6px;height:11px;border:solid #1B3A5C;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chk span{font-size:15.5px}.chk span small{display:block;color:var(--sub);font-size:13.5px;margin-top:2px}
+.chk:has(input:checked) span{color:var(--sub);text-decoration:line-through;text-decoration-color:var(--gold)}
+.warn,.ok{border-radius:14px;padding:14px 16px;margin:12px 0;font-size:15px}
+.warn{background:var(--warn);color:var(--warnink)}.ok{background:var(--okbg);color:var(--okink)}
+.warn b,.ok b{display:block;margin-bottom:2px}
+ul.dot{padding-left:20px;margin:6px 0}ul.dot li{margin:5px 0}
+ol.step{counter-reset:s;list-style:none;padding:0;margin:8px 0}
+ol.step li{counter-increment:s;position:relative;padding:0 0 12px 40px}
+ol.step li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:700;font-size:14px;display:grid;place-content:center}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:500}
+td.n{white-space:nowrap;font-weight:700}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;margin:10px 0;padding:10px 16px;text-align:center}
+.btn.g{background:var(--gold);color:#1B3A5C}
+.qa{border-left:3px solid var(--gold);padding:4px 0 4px 14px;margin:12px 0}
+.qa .en{font-weight:700}.qa .ko{color:var(--sub);font-size:14.5px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;min-height:50px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";float:right;color:var(--gold)}details[open] summary:after{content:"－"}
+details>div{padding:0 16px 14px}
+footer{padding:30px 0 50px;color:var(--sub);font-size:13.5px}
+@media(max-width:520px){.tl:before{left:36px}.tl>li{grid-template-columns:72px minmax(0,1fr)}.dd{font-size:13px}.card{padding:15px}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--sub);font-weight:500}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#arc{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="ov">US CRUISE CHECKLIST</div>
+  <h1>미국 크루즈<br>준비 서류 한 장 정리</h1>
+  <p>여권부터 ESTA, 승선일까지. 검색하지 않고 이 페이지만 따라 하면 되도록 정리했어요.</p>
+  <div class="ring">
+    <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="8"/><circle id="arc" cx="40" cy="40" r="32" fill="none" stroke="#D4A94A" stroke-width="8" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="201" transform="rotate(-90 40 40)" style="transition:stroke-dashoffset .5s"/></svg>
+    <div><b id="pct">0%</b> 준비 완료
+      <small id="cnt">체크한 항목은 이 폰에 저장돼요</small>
+      <button class="rbtn" id="reset" type="button">체크 모두 지우기</button></div>
+  </div>
+</div></header>
+
+<nav class="toc"><div class="scroll">
+  <a href="#when">언제 준비?</a><a href="#member">멤버십 회원 필독</a><a href="#passport">여권</a><a href="#esta">ESTA</a><a href="#proxy">대신 해주기</a><a href="#day">출발 당일</a><a href="#immig">입국심사</a><a href="#extra">하와이·알래스카</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="when">
+  <div class="ov2">TIMELINE</div>
+  <h2>언제 무엇을 준비하나요?</h2>
+  <ul class="tl">
+    <li><div class="dd">D-6개월</div><div>
+      <label class="chk"><input type="checkbox" data-k="t1"><span>여권 만료일 확인하기<small>승선일 기준으로 6개월 이상 남았는지 보세요.</small></span></label>
+      <label class="chk"><input type="checkbox" data-k="t2"><span>여권 영문 이름이 크루즈 예약 이름과 같은지 확인하기</span></label></div></li>
+    <li><div class="dd">D-3개월</div><div>
+      <label class="chk"><input type="checkbox" data-k="t3"><span>필요하면 여권 재발급 신청하기<small>보통 8근무일 정도 걸려요. 성수기엔 더 늦어질 수 있어요.</small></span></label>
+      <label class="chk"><input type="checkbox" data-k="t4"><span>새 여권을 받으면 바로 ESTA 새로 신청하기<small>기존 ESTA는 새 여권이 나오는 순간 쓸 수 없어요.</small></span></label></div></li>
+    <li><div class="dd">D-60~30</div><div>
+      <label class="chk"><input type="checkbox" data-k="t5"><span>선사 홈페이지·앱에서 온라인 체크인하기<small>여권 정보 입력, 승선 시간 선택, 승선권 받기.</small></span></label>
+      <label class="chk"><input type="checkbox" data-k="t6"><span>항공권·승선 전 호텔·여행자보험 준비하기</span></label></div></li>
+    <li><div class="dd">D-30</div><div>
+      <label class="chk"><input type="checkbox" data-k="t7"><span>ESTA 승인 상태 확인하기<small>아직 안 했다면 지금 하세요. 늦어도 출발 72시간 전까지!</small></span></label></div></li>
+    <li><div class="dd">D-7</div><div>
+      <label class="chk"><input type="checkbox" data-k="t8"><span>서류를 휴대폰 저장 + 종이로 출력하기<small>아래 '출발 당일' 목록 참고</small></span></label></div></li>
+    <li><div class="dd">D-1</div><div>
+      <label class="chk"><input type="checkbox" data-k="t9"><span>여권·ESTA·승선권 마지막으로 한 번 더 보기</span></label></div></li>
+  </ul>
+</section>
+
+<section id="member">
+  <div class="ov2">FOR MEMBERS</div>
+  <h2>멤버십 회원이 꼭 알아야 할 것</h2>
+  <div class="card">
+    <h3 style="margin-top:0">1. 멤버십은 '크루즈'만 예약해요</h3>
+    <p style="margin:0">항공권, 승선 전 호텔, ESTA, 여행자보험은 <b>각자 직접</b> 준비해야 해요. 여행사 패키지처럼 서류를 대신 챙겨주지 않으니, 이 페이지를 꼭 끝까지 봐 주세요.</p>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">2. 이름 철자는 여권과 100% 똑같이</h3>
+    <p style="margin:0">예약할 때 넣은 영문 이름(성·이름 순서, 띄어쓰기 포함)이 여권과 다르면 승선이 거부될 수 있어요. 다르다면 <b>출발 전에 미리</b> 수정 요청하세요.</p>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">3. 여권을 바꿨다면 세 군데를 고쳐요</h3>
+    <ul class="dot"><li>ESTA → 새로 신청</li><li>선사 온라인 체크인 → 새 여권번호·만료일로 수정</li><li>항공권 → 항공사 예약에 등록한 여권 정보 수정</li></ul>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">4. 마이애미 왕복 크루즈도 ESTA가 필요해요</h3>
+    <p style="margin:0">한국 사람은 비행기로 미국에 들어가니 <b>무조건 ESTA(또는 미국 비자)</b>가 있어야 해요. 푸에르토리코(산후안)와 미국령 버진아일랜드(세인트토마스)도 미국 땅이에요.</p>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">5. 연속 크루즈(백투백)는 90일을 계산해요</h3>
+    <p style="margin:0">ESTA로는 한 번에 최대 90일까지 머물 수 있어요. 카리브해·멕시코·캐나다를 다녀와도 <b>90일이 새로 시작되지 않아요.</b> 미국 도착일부터 미국을 완전히 떠나는 날까지 세어 보세요.</p>
+  </div>
+  <div class="warn"><b>⚠ 서류 문제로 못 타면 환불이 어려워요</b>여권·ESTA가 없어서 승선이 거부되면, 리워드로 예약했더라도 돌려받기 어려워요. 그래서 서류는 넉넉히 미리!</div>
+</section>
+
+<section id="passport">
+  <div class="ov2">PASSPORT</div>
+  <h2>여권 — 6개월 이상 남았나요?</h2>
+  <div class="ok"><b>✔ 안전한 기준: 승선일에 6개월 이상</b>선사마다 3개월·6개월 기준이 달라서, 6개월 이상이면 어느 배든 걱정 없어요. 남은 기간이 애매하면 그냥 새로 만드는 게 마음 편해요.</div>
+  <h3>정부24로 온라인 재발급 (구청 방문 1번만)</h3>
+  <p style="margin:0 0 8px">전자여권을 한 번이라도 받아본 적 있으면 온라인으로 신청할 수 있어요. 처음 여권을 만드는 경우, 영문 이름을 바꾸는 경우 등은 구청에 직접 가야 해요.</p>
+  <ol class="step">
+    <li>정부24 앱이나 홈페이지 → '여권 재발급' 검색</li>
+    <li>본인 인증 후 여권 사진 파일 올리기 (6개월 안에 찍은 사진, 흰 배경)</li>
+    <li>여권 종류 고르고 수수료 결제</li>
+    <li>받을 곳(구청) 고르기 — <b>신청 후엔 못 바꿔요</b></li>
+    <li>문자 받으면 기존 여권 + 신분증 들고 <b>본인이 직접</b> 받으러 가기</li>
+  </ol>
+  <div class="card"><table class="stack">
+    <thead><tr><th>항목</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td>걸리는 시간</td><td>보통 8근무일 (주말·공휴일 빼고)</td></tr>
+      <tr><td>수수료</td><td>10년 복수여권 58면 52,000원 / 26면 49,000원 (2026년 3월 기준)</td></tr>
+      <tr><td>사진 반려</td><td>규격이 안 맞으면 반려돼요. 결제금은 보통 7일 안에 자동 환불</td></tr>
+    </tbody></table></div>
+  <a class="btn" href="https://www.gov.kr" target="_blank" rel="noopener">정부24 바로가기 (www.gov.kr)</a>
+  <div class="warn"><b>⚠ 가짜 사이트 주의</b>정부24처럼 생긴 피싱 사이트가 많아요. 주소가 <b>www.gov.kr</b>인지 꼭 확인하세요.</div>
+</section>
+
+<section id="esta">
+  <div class="ov2">ESTA</div>
+  <h2>ESTA — 미국 무비자 입국 허가</h2>
+  <div class="card"><table class="stack">
+    <thead><tr><th>항목</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td>비용</td><td>1인당 약 <b>$40</b> (아기도 똑같이)</td></tr>
+      <tr><td>유효기간</td><td>승인 후 2년, 또는 여권 만료일 중 <b>빠른 날</b>까지</td></tr>
+      <tr><td>한 번에 머무는 기간</td><td>최대 90일</td></tr>
+      <tr><td>결과 나오는 시간</td><td>보통 몇 시간 안, 늦으면 72시간</td></tr>
+      <tr><td>신청 시기</td><td>출발 30일 전쯤 추천, <b>늦어도 72시간 전</b></td></tr>
+    </tbody></table></div>
+
+  <h3>🔁 여권을 새로 받았다면 — 이 순서대로</h3>
+  <ol class="step">
+    <li>새 여권 받기</li>
+    <li>새 여권으로 ESTA <b>처음부터 새로 신청</b> ('연장' 버튼은 없어요)</li>
+    <li>승인 메일·화면 캡처 저장</li>
+    <li>선사 온라인 체크인과 항공 예약의 여권 정보도 새 여권으로 수정</li>
+  </ol>
+  <div class="ok"><b>✔ 옛 ESTA는 신경 안 써도 돼요</b>새 여권으로 새로 신청하면 그걸로 끝이에요.</div>
+
+  <h3>신청 전 준비물</h3>
+  <ul class="dot">
+    <li>전자여권 (사진면을 휴대폰으로 찍어 올려요)</li>
+    <li>이메일 주소 (인증번호가 와요)</li>
+    <li>해외결제 되는 카드 (비자·마스터 등)</li>
+    <li>부모님 영문 이름 (돌아가셨어도 적어요)</li>
+    <li>직장 정보 (없으면 '없음' 선택)</li>
+    <li>미국 첫 숙소 주소 — 공항에서 바로 승선하면 <b>크루즈 터미널 주소</b></li>
+  </ul>
+
+  <h3>신청 순서 (공식 사이트, 한국어 선택 가능)</h3>
+  <ol class="step">
+    <li>esta.cbp.dhs.gov 접속 → 언어를 '한국어'로</li>
+    <li>'새 신청서' → '개인 신청' (가족·일행 여럿이면 '그룹 신청')</li>
+    <li>안내문 동의 → 여권 사진면 올리기</li>
+    <li>이메일 인증번호 입력</li>
+    <li>개인정보·연락처·미국 내 주소 입력</li>
+    <li>자격 질문 9개에 답하기 (대부분 '아니오')</li>
+    <li>여권번호·영문 이름·생년월일 <b>한 글자씩 다시 확인</b> → 결제</li>
+    <li>신청번호 저장 → 나중에 '기존 신청서 확인'에서 승인 여부 보기</li>
+  </ol>
+  <a class="btn g" href="https://esta.cbp.dhs.gov" target="_blank" rel="noopener">ESTA 공식 사이트 (esta.cbp.dhs.gov)</a>
+
+  <div class="warn"><b>⚠ 세 가지만 꼭 기억해요</b>
+    <ul class="dot" style="margin:4px 0 0">
+      <li>공식 주소는 <b>esta.cbp.dhs.gov</b> 하나뿐. 검색 광고에 나오는 대행 사이트는 몇 배 비싸요.</li>
+      <li>여권번호·이름·생년월일은 결제 후 못 고쳐요. 틀리면 $40 내고 다시 신청.</li>
+      <li>2021년 1월 이후 <b>쿠바</b>에 다녀왔거나 이란·북한 등에 간 적이 있으면 ESTA가 안 돼요 → 미국 관광비자(B1/B2)를 받아야 해요.</li>
+    </ul></div>
+  <p style="font-size:13.5px;color:var(--sub)">미국은 ESTA 질문 항목(SNS, 셀카 등)을 바꾸려는 논의를 하고 있어요. 신청하기 전에 화면 안내를 한 번 더 읽어 주세요.</p>
+</section>
+
+<section id="proxy">
+  <div class="ov2">HELP</div>
+  <h2>대신 해줄 수 있나요?</h2>
+  <div class="card">
+    <h3 style="margin-top:0">ESTA — 가족·팀원이 대신 입력해도 돼요 ⭕</h3>
+    <ul class="dot">
+      <li>공식 사이트에서 신청하다 보면 '제3자(대리인)가 작성' 항목이 있어요. 거기 체크하면 돼요.</li>
+      <li>여러 명을 한 번에 하려면 <b>'그룹 신청'</b>으로 해요. 신청번호 하나로 묶여서 관리가 쉬워요.</li>
+      <li>답변 내용은 반드시 <b>본인에게 물어보고</b> 사실대로 적어요. (방문 이력, 범죄·질병 질문 등)</li>
+      <li>대신 해줄 때 필요한 것: 여권 사진면 사진, 이메일, 부모님 영문 이름, 직장, 결제 카드</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">여권 — 본인이 해야 해요 🔺</h3>
+    <ul class="dot">
+      <li>온라인 신청도 <b>본인 휴대폰 인증</b>이 필요해요. 가족이 옆에 앉아서 화면을 같이 봐 주는 방식으로 도와주세요.</li>
+      <li>받을 때도 신분증 들고 본인이 직접 가야 해요.</li>
+      <li>몸이 불편하신 경우 등 예외가 있으니, 구청 여권민원실에 미리 전화로 물어보세요.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="day">
+  <div class="ov2">DEPARTURE DAY</div>
+  <h2>출발 당일 챙길 것</h2>
+  <label class="chk"><input type="checkbox" data-k="d1"><span>여권 원본<small>배에서 내릴 때까지 늘 가지고 다녀요</small></span></label>
+  <label class="chk"><input type="checkbox" data-k="d2"><span>ESTA 승인 화면 (캡처 + 출력)</span></label>
+  <label class="chk"><input type="checkbox" data-k="d3"><span>크루즈 승선권 (선사 앱 + 출력)</span></label>
+  <label class="chk"><input type="checkbox" data-k="d4"><span>수하물 태그 (선사에서 출력해 가방에 달기)</span></label>
+  <label class="chk"><input type="checkbox" data-k="d5"><span>왕복 항공권 (귀국편 포함)</span></label>
+  <label class="chk"><input type="checkbox" data-k="d6"><span>승선 전 호텔 예약 확인서</span></label>
+  <label class="chk"><input type="checkbox" data-k="d7"><span>해외결제 되는 신용카드 (선상 계좌 등록용)</span></label>
+  <label class="chk"><input type="checkbox" data-k="d8"><span>여행자보험 증서 (영문)</span></label>
+  <label class="chk"><input type="checkbox" data-k="d9"><span>여권 사본 사진을 휴대폰·메일에 따로 보관</span></label>
+</section>
+
+<section id="immig">
+  <div class="ov2">AT IMMIGRATION</div>
+  <h2>입국심사, 이렇게 답해요</h2>
+  <p style="margin:0 0 6px">짧고 똑같이 답하면 돼요. 크루즈 예약 확인서를 휴대폰에 띄워 두면 든든해요.</p>
+  <div class="qa"><div class="en">Q. What's the purpose of your visit?</div><div class="ko">방문 목적이 뭔가요?</div>
+    <div class="en">A. Tourism. I'm taking a cruise from Miami.</div><div class="ko">관광이요. 마이애미에서 크루즈를 타요.</div></div>
+  <div class="qa"><div class="en">Q. How long will you stay?</div><div class="ko">얼마나 머무나요?</div>
+    <div class="en">A. About two weeks. I'll fly back to Korea on January 10th.</div><div class="ko">2주 정도요. 1월 10일에 한국으로 돌아가요.</div></div>
+  <div class="qa"><div class="en">Q. Where will you stay?</div><div class="ko">어디서 지내나요?</div>
+    <div class="en">A. One night at a hotel, then on the cruise ship.</div><div class="ko">하룻밤은 호텔에서, 그다음엔 크루즈에서요.</div></div>
+  <div class="qa"><div class="en">Q. Do you have a return ticket?</div><div class="ko">돌아가는 항공권 있나요?</div>
+    <div class="en">A. Yes, here it is.</div><div class="ko">네, 여기 있어요.</div></div>
+  <p style="font-size:13.5px;color:var(--sub)">날짜·기간은 내 일정에 맞게 바꿔서 말하세요. 크루즈 중간에 미국 항구로 돌아오면 배에서 내릴 때 입국심사를 다시 받을 수 있어요.</p>
+</section>
+
+<section id="extra">
+  <div class="ov2">MORE ROUTES</div>
+  <h2>하와이·알래스카·캐나다 출발</h2>
+  <details><summary>하와이 크루즈</summary><div>하와이도 미국이라 <b>ESTA</b>면 돼요. 체크리스트는 위와 똑같아요.</div></details>
+  <details><summary>알래스카 크루즈 (시애틀 출발)</summary><div>미국 출발이면 <b>ESTA</b>만 있으면 돼요. 중간에 캐나다(빅토리아 등)에 들러도 배에서 내렸다 타는 정도면 보통 따로 필요 없지만, 선사 안내를 꼭 확인하세요.</div></details>
+  <details><summary>캐나다(밴쿠버) 출발·도착</summary><div>비행기로 캐나다에 들어가니 <b>캐나다 eTA</b>가 따로 필요해요. 미국 ESTA와 별개예요. 캐나다 정부 공식 사이트에서 신청하세요.</div></details>
+  <details><summary>미성년자(18세 미만)가 함께라면</summary><div>부모 중 한 명만 함께 가거나 부모 없이 간다면, 선사마다 <b>영문 부모 동의서</b>를 요구할 수 있어요. 예약한 선사 안내를 미리 확인해 주세요.</div></details>
+</section>
+
+</main>
+<footer><div class="wrap">
+  2026년 12월 기준으로 정리했어요. 수수료와 규정은 바뀔 수 있으니, 결제 전에는 공식 사이트 화면의 안내를 따라 주세요.<br>
+  궁금한 점은 담당 리더에게 DM 주세요 😊
+</div></footer>
+
+<script>{
+  const boxes=[...document.querySelectorAll('input[data-k]')];
+  const arc=document.getElementById('arc'),pct=document.getElementById('pct'),cnt=document.getElementById('cnt');
+  const KEY='usCruiseDocs';
+  let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  boxes.forEach(b=>{b.checked=!!saved[b.dataset.k]});
+  function upd(){
+    const n=boxes.filter(b=>b.checked).length,p=Math.round(n/boxes.length*100);
+    arc.setAttribute('stroke-dashoffset',201-201*p/100);pct.textContent=p+'%';
+    cnt.textContent=n+' / '+boxes.length+'개 완료 · 이 폰에 저장돼요';
+  }
+  boxes.forEach(b=>b.addEventListener('change',()=>{
+    saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}upd();
+  }));
+  document.getElementById('reset').addEventListener('click',()=>{
+    boxes.forEach(b=>b.checked=false);saved={};try{localStorage.removeItem(KEY)}catch(e){}upd();
+  });
+  upd();
+}</script>
+</body>
+</html>
